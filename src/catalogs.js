@@ -10,7 +10,8 @@
       { code:  "9741", name: "ESCALANTE QUISPE LEONARDO", area: "CR 60126", coordinatorCode: "SUP-002" },
       { code:  "7615", name: "FERNANDEZ RUIZ KLEBER", area: "CR 60126", coordinatorCode: "SUP-002" },
       { code:  "8121", name: "AUCCATOMA GUARDIA JOSÉ", area: "CR 60126", coordinatorCode: "SUP-002" },
-      { code:  "8665", name: "RODRIGUEZ ALBORNOZ DAVID", area: "CR 60126", coordinatorCode: "SUP-002" }
+      { code:  "8665", name: "RODRIGUEZ ALBORNOZ DAVID", area: "CR 60126", coordinatorCode: "SUP-002" },
+      { code: "8633", name: "LAZARO HUAMAN KEVIN", area: "CR 60126", coordinatorCode: "SUP-002" }
     ],
     coordinators: [
       { code: "SUP-001", name: "VILLALBA BANDA JUAN CARLOS", role: "Coordinador CR 60126" },
