@@ -7,7 +7,7 @@
       { code: "5894", name: "SANTOS GALLARDO NOE", area: "LDS", coordinatorCode: "SUP-004" },
       { code:  "5573", name: "VIZCARRA CAVERO CARLOS", area: "CR 60126", coordinatorCode: "SUP-001" },
       { code:  "8281", name: "AMES VAZQUEZ RAUL", area: "CR 60126", coordinatorCode: "SUP-002" },
-      { code:  "9741", name: "ESCALANTE QUISPE LEONARDO", area: "CR 60126", coordinatorCode: "SUP-002" },
+      { code:  "8741", name: "ESCALANTE QUISPE LEONARDO", area: "CR 60126", coordinatorCode: "SUP-002" },
       { code:  "7615", name: "FERNANDEZ RUIZ KLEBER", area: "CR 60126", coordinatorCode: "SUP-002" },
       { code:  "8121", name: "AUCCATOMA GUARDIA JOSÉ", area: "CR 60126", coordinatorCode: "SUP-002" },
       { code:  "8665", name: "RODRIGUEZ ALBORNOZ DAVID", area: "CR 60126", coordinatorCode: "SUP-002" },
